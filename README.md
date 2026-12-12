@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 14 | 14 | 0 | 9 | 12 |
-| last60d | 2026-10-12 | 0 | 31 | 30 | 1 | 18 | 30 |
-| 90d | 2026-09-12 | 3 | 61 | 44 | 7 | 27 | 61 |
-| last180d | 2026-06-14 | 5 | 167 | 56 | 27 | 46 | 163 |
-| 360d | 2025-12-16 | 10 | 302 | 71 | 53 | 56 | 307 |
-| last720d | 2024-12-21 | 20 | 584 | 73 | 138 | 73 | 1065 |
+| 30d | 2026-11-12 | 0 | 12 | 14 | 0 | 9 | 12 |
+| last60d | 2026-10-13 | 0 | 31 | 30 | 1 | 18 | 30 |
+| 90d | 2026-09-13 | 3 | 61 | 44 | 7 | 27 | 61 |
+| last180d | 2026-06-15 | 5 | 167 | 55 | 27 | 46 | 163 |
+| 360d | 2025-12-17 | 10 | 302 | 71 | 53 | 56 | 307 |
+| last720d | 2024-12-22 | 20 | 584 | 73 | 138 | 73 | 1065 |
 
 ## Release assets
 
@@ -121,4 +121,4 @@ Install metadata for cluster-api-provider-aws lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:02:54Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:44:27Z._
