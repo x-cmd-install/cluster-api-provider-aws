@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 1919,
       "digest": "sha256:c16d22baf7ec8682322d22243e81ea48b7da521baeb19af1a3eef249dc2bff27",
-      "download_count": 48,
+      "download_count": 49,
       "created_at": "2026-09-30T12:44:01Z",
       "updated_at": "2026-09-30T12:44:02Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api-provider-aws/releases/download/v2.13.1/cluster-template-eks-clusterclass.yaml"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 1781,
       "digest": "sha256:0ccaadb6882f66aa883aead94aeffd3c3d9584361865efd22cf5ee3fa7b52ee7",
-      "download_count": 27,
+      "download_count": 28,
       "created_at": "2026-09-30T12:43:53Z",
       "updated_at": "2026-09-30T12:43:54Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api-provider-aws/releases/download/v2.13.1/cluster-template-eks-managedmachinepool-vpccni.yaml"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 26468,
       "digest": "sha256:0e985724425ae24257fa45fa65f08e10c31c3538032081299f1a499f3e98e9a7",
-      "download_count": 103,
+      "download_count": 105,
       "created_at": "2026-09-30T12:43:56Z",
       "updated_at": "2026-09-30T12:43:56Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api-provider-aws/releases/download/v2.13.1/cluster-template.yaml"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 93757602,
       "digest": "sha256:b629dec12160d9fdebe7651d1bfe3bf01cfe7ef855fe26d4dcd24b8ad9078afe",
-      "download_count": 6136,
+      "download_count": 6143,
       "created_at": "2026-09-30T12:43:47Z",
       "updated_at": "2026-09-30T12:43:53Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api-provider-aws/releases/download/v2.13.1/clusterawsadm-linux-amd64"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 83558562,
       "digest": "sha256:1aa82e4e904fad85b4557ac30b31aa11665a636d5650c0259ce814d8a3044282",
-      "download_count": 1296,
+      "download_count": 1298,
       "created_at": "2026-09-30T12:43:35Z",
       "updated_at": "2026-09-30T12:43:41Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api-provider-aws/releases/download/v2.13.1/clusterawsadm-linux-arm64"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 95625216,
       "digest": "sha256:01122561797a3ebcceddf742ea2ab8db453f7cb16db13b64b776f78ec6ddbcea",
-      "download_count": 1042,
+      "download_count": 1043,
       "created_at": "2026-09-30T12:43:42Z",
       "updated_at": "2026-09-30T12:43:46Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api-provider-aws/releases/download/v2.13.1/clusterawsadm-windows-amd64.exe"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 1216277,
       "digest": "sha256:6fb76f0e60ddccad21c726c755bd24d52d227e4336f2b2a7f285e42090a40db1",
-      "download_count": 6760,
+      "download_count": 6825,
       "created_at": "2026-09-30T12:44:05Z",
       "updated_at": "2026-09-30T12:44:06Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api-provider-aws/releases/download/v2.13.1/infrastructure-components.yaml"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 1483,
       "digest": "sha256:5b8f97c9f03ab0f77621bbbbf8b15383c47c63c42f43a523fe4a1da6bd1b3e3a",
-      "download_count": 12285,
+      "download_count": 12420,
       "created_at": "2026-09-30T12:44:05Z",
       "updated_at": "2026-09-30T12:44:05Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cluster-api-provider-aws/releases/download/v2.13.1/metadata.yaml"
