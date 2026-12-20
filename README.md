@@ -14,11 +14,11 @@ x install cluster-api-provider-aws
 
 ## Code insight
 
-Total: **257,335** lines of code across **1015** files in the top 5 languages.
+Total: **257,578** lines of code across **1016** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 150,652 | 25,088 | 20,284 | 692 |
+| Go | 150,895 | 25,117 | 20,308 | 693 |
 | Yaml | 103,283 | 616 | 429 | 290 |
 | Sh | 866 | 578 | 262 | 26 |
 | Makefile | 761 | 140 | 227 | 6 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.11.3` (2026-09-30)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-19
 - **Assets in release**: 42
 
 ## Popularity
 
-- **Stars**: 733 · **Forks**: 740 · **Open issues**: 1,910 · **Contributors**: 720
+- **Stars**: 734 · **Forks**: 741 · **Open issues**: 1,910 · **Contributors**: 721
 
 ## Totals (cumulative)
 
-- **Releases**: 105 · **Merged PRs**: 3343 · **Open PRs**: 75 · **Closed issues**: 1729 · **Open issues**: 181 · **Commits**: 5966
+- **Releases**: 105 · **Merged PRs**: 3344 · **Open PRs**: 74 · **Closed issues**: 1729 · **Open issues**: 181 · **Commits**: 5968
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 5 | 14 | 0 | 8 | 6 |
-| last60d | 2026-10-20 | 0 | 31 | 32 | 1 | 19 | 32 |
-| 90d | 2026-09-20 | 3 | 49 | 48 | 4 | 27 | 51 |
-| last180d | 2026-06-22 | 5 | 164 | 61 | 25 | 48 | 160 |
-| 360d | 2025-12-24 | 10 | 302 | 74 | 53 | 57 | 309 |
-| last720d | 2024-12-29 | 20 | 587 | 75 | 139 | 74 | 1071 |
+| 30d | 2026-11-20 | 0 | 6 | 13 | 0 | 7 | 7 |
+| last60d | 2026-10-21 | 0 | 28 | 32 | 1 | 18 | 29 |
+| 90d | 2026-09-21 | 3 | 49 | 48 | 3 | 27 | 48 |
+| last180d | 2026-06-23 | 5 | 165 | 61 | 25 | 47 | 150 |
+| 360d | 2025-12-25 | 10 | 303 | 73 | 53 | 57 | 310 |
+| last720d | 2024-12-30 | 20 | 588 | 74 | 139 | 74 | 1073 |
 
 ## Release assets
 
@@ -121,4 +121,4 @@ Install metadata for cluster-api-provider-aws lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:04:23Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:54:27Z._
