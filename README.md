@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 734 · **Forks**: 743 · **Open issues**: 1,911 · **Contributors**: 722
+- **Stars**: 734 · **Forks**: 742 · **Open issues**: 1,911 · **Contributors**: 722
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 8 | 15 | 0 | 8 | 7 |
-| last60d | 2026-10-24 | 0 | 28 | 32 | 1 | 19 | 29 |
-| 90d | 2026-09-24 | 3 | 49 | 49 | 3 | 28 | 49 |
-| last180d | 2026-06-26 | 5 | 156 | 61 | 26 | 44 | 151 |
-| 360d | 2025-12-28 | 10 | 306 | 74 | 58 | 53 | 311 |
-| last720d | 2025-01-02 | 20 | 591 | 75 | 145 | 69 | 1075 |
+| 30d | 2026-11-24 | 0 | 8 | 15 | 0 | 8 | 7 |
+| last60d | 2026-10-25 | 0 | 28 | 31 | 1 | 19 | 29 |
+| 90d | 2026-09-25 | 3 | 49 | 49 | 3 | 28 | 49 |
+| last180d | 2026-06-27 | 5 | 156 | 61 | 26 | 44 | 151 |
+| 360d | 2025-12-29 | 10 | 306 | 74 | 58 | 53 | 311 |
+| last720d | 2025-01-03 | 20 | 591 | 75 | 145 | 69 | 1075 |
 
 ## Release assets
 
@@ -121,4 +121,4 @@ Install metadata for cluster-api-provider-aws lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:54:45Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:06:09Z._
