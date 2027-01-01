@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 105 · **Merged PRs**: 3350 · **Open PRs**: 76 · **Closed issues**: 1735 · **Open issues**: 177 · **Commits**: 5976
+- **Releases**: 105 · **Merged PRs**: 3350 · **Open PRs**: 77 · **Closed issues**: 1735 · **Open issues**: 177 · **Commits**: 5976
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 11 | 15 | 0 | 9 | 8 |
-| last60d | 2026-11-01 | 0 | 30 | 27 | 1 | 15 | 28 |
-| 90d | 2026-10-02 | 0 | 43 | 47 | 2 | 25 | 40 |
-| last180d | 2026-07-04 | 5 | 153 | 62 | 23 | 45 | 149 |
-| 360d | 2026-01-05 | 10 | 308 | 75 | 57 | 54 | 309 |
-| last720d | 2025-01-10 | 20 | 590 | 76 | 145 | 70 | 1070 |
+| 30d | 2026-12-02 | 0 | 10 | 16 | 0 | 9 | 8 |
+| last60d | 2026-11-02 | 0 | 29 | 28 | 1 | 15 | 28 |
+| 90d | 2026-10-03 | 0 | 43 | 44 | 2 | 24 | 40 |
+| last180d | 2026-07-05 | 5 | 153 | 63 | 22 | 45 | 149 |
+| 360d | 2026-01-06 | 10 | 306 | 75 | 57 | 54 | 309 |
+| last720d | 2025-01-11 | 20 | 590 | 77 | 145 | 70 | 1069 |
 
 ## Release assets
 
@@ -121,4 +121,4 @@ Install metadata for cluster-api-provider-aws lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:13:53Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:47:08Z._
